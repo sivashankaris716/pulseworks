@@ -1,0 +1,1 @@
+export default function PlaceholderPage({title}){return <div className="page-heading"><div><p className="eyebrow">PULSEWORKS AI</p><h1>{title}</h1><p className="muted">This workspace section is ready for further implementation.</p></div></div>}
